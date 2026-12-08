@@ -124,5 +124,6 @@ def envolver_em_template(abas, engine=None, titulo="Voluntariado Comunitário", 
         title=titulo,
         accent_base_color="#0f4c81",
         header_background="#0f4c81",
+        theme_toggle=False,
         main=[corpo],
     )
